@@ -1,0 +1,19 @@
+{
+  "name": "educloud-bucket-storage",
+  "version": "1.0.0",
+  "description": "Aplikasi simulasi Bucket Storage untuk UAS Cloud Computing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "dotenv": "^16.4.7",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}

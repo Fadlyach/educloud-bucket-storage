@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EduCloud — Bucket Storage</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <section id="loginView" class="login-wrap">
+    <div class="login-card">
+      <div class="brand-mark">☁</div>
+      <p class="eyebrow">CLOUD STORAGE INSTITUSI PENDIDIKAN</p>
+      <h1>EduCloud</h1>
+      <p class="muted">Masuk sebagai administrator untuk mengelola dokumen akademik.</p>
+      <form id="loginForm">
+        <label>Username<input id="username" autocomplete="username" value="admin" required></label>
+        <label>Password<input id="password" type="password" autocomplete="current-password" required></label>
+        <button class="primary full" type="submit">Masuk ke Dashboard</button>
+        <p id="loginError" class="error"></p>
+      </form>
+      <small>Demo awal: admin / admin123 (segera ganti melalui file .env)</small>
+    </div>
+  </section>
+
+  <div id="appView" class="app hidden">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark small">☁</span><div><b>EduCloud</b><small>Bucket Storage</small></div></div>
+      <button id="createBucketBtn" class="primary full">＋ Buat bucket</button>
+      <div class="side-label">DAFTAR BUCKET</div>
+      <nav id="bucketList" class="bucket-list"></nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span> Server aktif <button id="logoutBtn" class="logout">Keluar</button></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><p class="eyebrow">PENGELOLAAN PENYIMPANAN</p><h1 id="pageTitle">Pilih bucket</h1><p id="pageSubtitle" class="muted">Kelola dokumen akademik dalam satu tempat.</p></div>
+        <div class="top-actions"><div class="search-box"><span>⌕</span><input id="searchInput" placeholder="Cari nama file di semua bucket..."></div></div>
+      </header>
+
+      <section id="workspace" class="workspace">
+        <div class="welcome"><div class="welcome-icon">☁</div><h2>Selamat datang di EduCloud</h2><p>Pilih bucket di sebelah kiri untuk mulai mengelola file dan folder.</p></div>
+      </section>
+      <footer>EduCloud Bucket Storage <span>Cloud Computing · Sistem Informasi</span></footer>
+    </main>
+  </div>
+  <div id="previewModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="previewTitle">
+    <div class="modal-card">
+      <div class="modal-head"><h2 id="previewTitle">Pratinjau dokumen</h2><button id="closePreviewBtn" class="btn" type="button">Tutup ✕</button></div>
+      <div id="previewBody" class="preview-body"></div>
+    </div>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
