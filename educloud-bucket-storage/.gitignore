@@ -1,11 +1,16 @@
 
-node_modules/
+# Environment variables / secrets
 .env
+.env.*
+!.env.example
 
+# Dependencies
+node_modules/
+
+# Local storage
 storage/*
 !storage/.gitkeep
 
+# Local data
 data/*
 !data/buckets.json
-
-.DS_Store

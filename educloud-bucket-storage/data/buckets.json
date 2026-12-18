@@ -4,35 +4,57 @@
       "id": "bucket-akademik",
       "name": "bucket-akademik",
       "description": "Penyimpanan data mahasiswa",
-      "folders": ["Data_Mahasiswa", "Data_Nilai", "Kartu_Rencana_Studi", "Transkrip_Nilai"],
+      "folders": [
+        "Data_Mahasiswa",
+        "Data_Nilai",
+        "Kartu_Rencana_Studi",
+        "Transkrip_Nilai"
+      ],
       "createdAt": "2026-12-16T00:00:00.000Z"
     },
     {
       "id": "bucket-dosen",
       "name": "bucket-dosen",
       "description": "Penyimpanan data dosen",
-      "folders": ["Data_Dosen", "RPS", "Materi_Pengajaran"],
+      "folders": [
+        "Data_Dosen",
+        "RPS",
+        "Materi_Pengajaran",
+        "Gaji"
+      ],
       "createdAt": "2026-12-16T00:00:00.000Z"
     },
     {
       "id": "bucket-materi",
       "name": "bucket-materi",
       "description": "Penyimpanan materi perkuliahan",
-      "folders": ["Materi_Kuliah", "Modul_Praktikum", "Presentasi"],
+      "folders": [
+        "Materi_Kuliah",
+        "Modul_Praktikum",
+        "Presentasi"
+      ],
       "createdAt": "2026-12-16T00:00:00.000Z"
     },
     {
       "id": "bucket-administrasi",
       "name": "bucket-administrasi",
       "description": "Dokumen administrasi",
-      "folders": ["Surat_Menyurat", "Keuangan", "Akreditasi"],
+      "folders": [
+        "Surat_Menyurat",
+        "Keuangan",
+        "Akreditasi"
+      ],
       "createdAt": "2026-12-16T00:00:00.000Z"
     },
     {
       "id": "bucket-arsip",
       "name": "bucket-arsip",
       "description": "Penyimpanan arsip akademik",
-      "folders": ["Arsip_Akademik", "Arsip_Kegiatan", "Arsip_Lulusan"],
+      "folders": [
+        "Arsip_Akademik",
+        "Arsip_Kegiatan",
+        "Arsip_Lulusan"
+      ],
       "createdAt": "2026-12-16T00:00:00.000Z"
     }
   ]
